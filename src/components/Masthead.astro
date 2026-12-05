@@ -62,6 +62,8 @@ const { title, tagline, stamp = [], lede, links = [] } = Astro.props;
   }
 
   h1 {
+    /* small basis keeps the stamp beside the title instead of wrapping under it */
+    flex: 1 1 18rem;
     font-size: clamp(38px, 6.2vw, 66px);
     line-height: 0.98;
     font-weight: 800;
@@ -84,6 +86,8 @@ const { title, tagline, stamp = [], lede, links = [] } = Astro.props;
     line-height: 1.9;
     color: var(--ink-faint);
     text-align: right;
+    max-width: 48ch;
+    text-wrap: balance;
   }
 
   .stamp b {
