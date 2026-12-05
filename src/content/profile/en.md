@@ -144,6 +144,10 @@ skills:
 # company порожній → у лівій колонці показується назва проекту.
 # Для запису без кейсу заповни всі поля вручну і постав project: null.
 experience:
+  - company: ''
+    project: 'apus'
+  - company: ''
+    project: 'kontrabas'
   - company: 'Noble.codes'
     role: 'Full-Stack Engineer'
     period: 'April 2025 - Present'
